@@ -11,6 +11,7 @@
 ### Miguel
 - **Character Creation**: Developed a diverse array of characters, each with unique traits and characteristics.
 - **Animations**: Brought life to the game through captivating and fluid animations, making the characters truly come alive.
+- **Gameplay Mechanics**: Developed shooting mechanics including select-fire modes such as single fire, burst fire, and automatic fire. Implemented player movement mechanics including jumping, sprinting, regular directional movement (up, down, left, right), and strafing, along with a stamina bar system. Additionally, developed a health system featuring health regeneration over time.
 
 ### David
 - **Main Menu**: Contributed to the creation of the main menu, ensuring it captivates players from the start.
